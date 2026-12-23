@@ -4,6 +4,7 @@
 # - name: Project title
 #   description: One or two sentences on what you built and why it matters.
 #   url: https://github.com/MALCyber-ai/repo-name
+#   action: View repository
 #   tags:
 #     - Linux
 #     - Networking
@@ -14,3 +15,12 @@
   tags:
     - Linux
     - SSH
+
+- name: "TryHackMe: AI Models & Data"
+  description: Completed TryHackMe’s AI Models & Data room, covering training-data provenance, PII in model weights, and the risks inherited when fine-tuning third-party models.
+  url: https://tryhackme.com/room/aimodelsdata
+  action: View room
+  tags:
+    - TryHackMe
+    - AI Security
+    - Machine Learning
