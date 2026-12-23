@@ -2,7 +2,7 @@
 layout: page
 title: Projects
 permalink: /projects/
-lede: Labs and builds, with the repository linked on each card.
+lede: Labs, rooms, and builds, with each card linking to the work.
 ---
 
 {% if site.data.projects.size > 0 %}
@@ -19,7 +19,7 @@ lede: Labs and builds, with the repository linked on each card.
         {% endfor %}
       </ul>
       {% endif %}
-      <span class="card-action">View repository<span class="visually-hidden"> (opens in a new tab)</span></span>
+      <span class="card-action">{{ project.action | default: "View repository" }}<span class="visually-hidden"> (opens in a new tab)</span></span>
     </a>
   </li>
   {% endfor %}
